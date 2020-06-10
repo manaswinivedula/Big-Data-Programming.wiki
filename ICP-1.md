@@ -22,7 +22,7 @@
 
 [Video Link](https://drive.google.com/file/d/15U5_VjeNdu7uWLJFpKI11uRoFLXQJCCT/view?usp=sharing)
 
-[Refernces](https://data-flair.training/blogs/top-hadoop-hdfs-commands-tutorial/)
+[References](https://data-flair.training/blogs/top-hadoop-hdfs-commands-tutorial/)
 
 
 
