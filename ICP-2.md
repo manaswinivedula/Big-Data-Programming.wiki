@@ -18,7 +18,8 @@ The Reducer code for Task 2 is shown below.
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-2/Documentation/p2.PNG)
 
-The following is the output of Task 2(https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-2/Documentation/o2.PNG)
+The following is the output of Task 2
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-2/Documentation/o2.PNG)
 
 ****Task3:****: To check whether the given number is prime or not using Hadoop Mapping and reducing functions. where 0 represents prime number 1 represents a nonprime number.
 
@@ -32,6 +33,6 @@ The following is the output of Task3.
 
  Links:
 
-[https://drive.google.com/file/d/1vhUH1aWsO6ehwA4KENUJiKTua9gnBXb0/view?usp=sharing](Video link)
+[Video](https://drive.google.com/file/d/1vhUH1aWsO6ehwA4KENUJiKTua9gnBXb0/view?usp=sharing)
 
 [Refernces](https://umkc.app.box.com/s/xk4jj0do3p7fa3swx6utcuazx3wny8j8)
