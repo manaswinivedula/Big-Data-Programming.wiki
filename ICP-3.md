@@ -1,8 +1,7 @@
 **Matrix multiplication using Hadoop Map reduce**
 
 2 input matrices m1 and m2 are placed in the Input folder of Cloudera.
-
-
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/i5.PNG)
 
 matrix 1:
 
@@ -19,7 +18,7 @@ Input is given in the format (N, j, k, N_jk_) where j is a row, k is column and 
 
 Mapper class:
 
-Map function generates key value pairs for each (i,k) with values (Q,j,Q_ij_) and (R,j,R_jk_) for all values of j.
+Map function generates key value pairs for each (i,k) with values (M,j,M_ij_) and (N,j,N_jk_) for all values of j.
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/j2.PNG)
 
 
@@ -32,22 +31,26 @@ Reduce function takes each (i,k) pair, sorts the values starting with M in matri
 main class:
 
 It is responsible for the control flow and execution of map and reducer classes.
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/j4.PNG)
 
 
 
 execution commands:
 
-Executing the MatrixMultiply.jar file by specifying the paths of input and output folders.
+Executing the MatrixMultiply.jar file by specifying the paths of input and output folders using the following commands.
 https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/j1.PNG
 
 
-Output folder:
+Output folder: This is the output folder in hue
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/i6.PNG)
 
 
 
-Output:
+Output: This is the product of two matrices.
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/i4.PNG)
 
 
 
 References:
+https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
+https://github.com/autopear/Intellij-Hadoop/blob/master/README.md
