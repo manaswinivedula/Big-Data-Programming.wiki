@@ -1,6 +1,6 @@
-**Matrix multiplication using Hadoop Map reduce**
-
-2 input matrices m1 and m2 are placed in the Input folder of Cloudera.
+## # **Matrix multiplication using Hadoop Map reduce**
+## Manaswini Vedula ClassID-6
+2 input matrices M and N are placed in the Input folder of Cloudera.
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/i5.PNG)
 
 matrix 1:
@@ -38,7 +38,7 @@ It is responsible for the control flow and execution of map and reducer classes.
 execution commands:
 
 Executing the MatrixMultiply.jar file by specifying the paths of input and output folders using the following commands.
-https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/j1.PNG
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/j4.PNG)
 
 
 Output folder: This is the output folder in hue
