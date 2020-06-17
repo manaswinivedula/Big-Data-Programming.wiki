@@ -1,0 +1,55 @@
+**Matrix multiplication using Hadoop Map reduce**
+
+2 input matrices m1 and m2 are placed in the Input folder of Cloudera.
+
+
+
+matrix 1:
+
+Input is given in the format (M, i, j, M_ij_) where i is the row, j is the column and M_ij_ is the value for ith row and jth column.
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/i1.PNG)
+
+
+
+matrix 2:
+
+Input is given in the format (N, j, k, N_jk_) where j is a row, k is column and N_jk_ is the value for jth row and kth column.
+https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/i2.PNG
+
+
+Mapper class:
+
+Map function generates key value pairs for each (i,k) with values (Q,j,Q_ij_) and (R,j,R_jk_) for all values of j.
+
+https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/j2.PNG
+
+
+Reducer class:
+
+Reduce function takes each (i,k) pair, sorts the values starting with M in matrix 1, and sorts values starting with R in matrix 2. It then multiplies M_ij_ with M_jk_ and finally calculates their sum.
+
+https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/j3.PNG
+
+
+main class:
+
+It is responsible for the control flow and execution of map and reducer classes.
+
+
+
+execution commands:
+
+Executing the MatrixMultiply.jar file by specifying the paths of input and output folders.
+https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/j1.PNG
+
+
+Output folder:
+
+
+
+Output:
+https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/i4.PNG
+
+
+
+References:
