@@ -1,4 +1,4 @@
-## # **Matrix multiplication using Hadoop Map reduce**
+##  **Matrix multiplication using Hadoop Map reduce**
 ## Manaswini Vedula ClassID-6
 2 input matrices M and N are placed in the Input folder of Cloudera.
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-3/Documentation/i5.PNG)
