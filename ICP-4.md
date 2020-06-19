@@ -37,7 +37,7 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-4/Documentation/p4.PNG)
 
-**5. Sort by clause performs on column names of Hive tables to sort the output. **
+**5. Sort by clause performs on column names of Hive tables to sort the output.**
 
 `select distributer_name,year from petrol sort by year limit 10`;
 
