@@ -1,4 +1,4 @@
-Hive NoSql commands.
+## Hive commands.
 
 ### Task 1: Using the petrol data set
 
