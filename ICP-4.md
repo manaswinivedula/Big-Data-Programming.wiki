@@ -10,7 +10,7 @@ Hive NoSql commands.
 
 **load data local inpath ‘/home/cloudera/Downloads/petrol.txt’  into table petrol;**
 
-###Queries:
+### Queries:
 
 1. To know the total amount of petrol in volume sold by every distributor in real life.
 
