@@ -60,7 +60,7 @@
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-5/Documentation/t9.PNG)
 
 ## Task2
-**1. The file tables-schemas.hql will create a table in hive data warehouse and load the local data to the hive table **
+**1. The file tables-schemas.hql will create a table in hive data warehouse and load the local data to the hive table.**
 
 `hive -f tables-schemas.hql`
 
