@@ -22,7 +22,7 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-5/Documentation/t3.PNG)
 
-**4.checking the imported records using the below command. **
+**4.checking the imported records using the below command.**
 
 `hadoop fs -ls employees/`
 `hadoop fs -cat employees/*`
@@ -98,7 +98,7 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-5/Documentation/t15.PNG)
 
-**3. Created a new table named stocks1 in MYSQL **
+**3. Created a new table named stocks1 in MYSQL.**
 
 `create table stocks1(dt DATE,val1 FLOAT, val2 FLOAT, val3 FLOAT, val4 FLOAT,val5 BIGINT, val6 FLOAT);`
 
@@ -128,7 +128,7 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-5/Documentation/t19.PNG)
 
-**7. To count the same number of day, month or year from the stocks1 and ordering them their numbers**
+**7. To count the same number of day, month or year from the stocks1 and ordering them their numbers.**
 
 `select word,count(1) as count from (select explode(split(dt,'-')) as word from stocks1)w group by word order by word;`
 
@@ -146,7 +146,7 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-5/Documentation/t22.PNG)
 
-**9. To calculate the top 5 dates on which stocks have the highest prices **
+**9. To calculate the top 5 dates on which stocks have the highest prices.**
 
 `select dt,val5 from stocks order by val5 DESC limit 5;`
 
