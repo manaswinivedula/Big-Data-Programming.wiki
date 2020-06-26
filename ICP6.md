@@ -1,4 +1,4 @@
-# Solr and Lucene
+# Apache Solr and Apache Lucene
 
 ## Task 1
 
