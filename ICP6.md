@@ -11,26 +11,32 @@
 
 **2. These are the added fields in the schema.xml file**
 
-`<field name="id" type="string" indexed="true" stored="true" required="true" multiValued="false" /> `
+`<field name="id" type="string" indexed="true" stored="true" required="true" multiValued="false" />
+ `
 `<field name="asin" type="string" indexed="true" stored="true" multiValued="false" />`
 `<field name="reviewerName" type="string" indexed="true" stored="true" multiValued="false" />`
+
 `<field name="helpful" type="string" indexed="true" stored="true" multiValued="false" />`
 `<field name="reviewText" type="string" indexed="true" stored="true" multiValued="false" />`
+
 `<field name="overall" type="string" indexed="true" stored="true" multiValued="false" />`
+
 `<field name="summary" type="string" indexed="true" stored="true" multiValued="false" />`
+
 `<field name="unixReviewTime" type="string" indexed="true" stored="true" multiValued="false" />`
-`<field name="ReviewTime" type="string" indexed="true" stored="true" multiValued="false" />`### 
+
+`<field name="ReviewTime" type="string" indexed="true" stored="true" multiValued="false" />` 
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/x1.PNG)
 
-**3.After editing and saving that Schema.XML file now creating a directory names music2 and loading this lucene schema file to the Solr and creating a collection music2 **
+**3.After editing and saving that Schema.XML file now creating a directory names music2 and loading this lucene schema file to the Solr and creating a collection music2**
 
 `solrctl instancedir --create music2 /tmp/music2`
  `solrctl collection --create music2`
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c1.2.PNG)
 
-**4.**Now, copying all the data from the CSV file, and pasting it to the solr document.
+**4. Now, copy all the data from the CSV file, and paste it to the solr document.**
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/s1.PNG)
 
@@ -89,6 +95,10 @@
 `<field name="series_t" type="text_general" indexed="true" stored="true"/>`
 `<field name="sequence_i" type="text_general" indexed="true" stored="true"/>`
 `<field name="genre_s" type="text_general" indexed="true" stored="true"/>`
+
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c2.PNG)
+
+**3. Now, copy all the data from the CSV file, and paste it to the solr document.**
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/s7.PNG)
 
