@@ -95,7 +95,7 @@
 
 `solrctl collection --create booknew`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/x2.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c2.PNG)
 
 **2. These are the fields that are added to the schema.xml file**
 
@@ -105,7 +105,7 @@
 
 `<field name="genre_s" type="text_general" indexed="true" stored="true"/>`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c2.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/x2.PNG)
 
 **3. Now, copy all the data from the CSV file, and paste it to the solr document.**
 
