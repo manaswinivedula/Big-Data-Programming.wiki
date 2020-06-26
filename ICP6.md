@@ -95,7 +95,7 @@
 
 `solrctl collection --create booknew`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c2.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/x2.PNG)
 
 **2. These are the fields that are added to the schema.xml file**
 
