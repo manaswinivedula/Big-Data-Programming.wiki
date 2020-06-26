@@ -11,12 +11,14 @@
 
 **2. These are the added fields in the schema.xml file**
 
-`<field name="id" type="string" indexed="true" stored="true" required="true" multiValued="false" />
- `
+`<field name="id" type="string" indexed="true" stored="true" required="true" multiValued="false" />`
+
 `<field name="asin" type="string" indexed="true" stored="true" multiValued="false" />`
+
 `<field name="reviewerName" type="string" indexed="true" stored="true" multiValued="false" />`
 
 `<field name="helpful" type="string" indexed="true" stored="true" multiValued="false" />`
+
 `<field name="reviewText" type="string" indexed="true" stored="true" multiValued="false" />`
 
 `<field name="overall" type="string" indexed="true" stored="true" multiValued="false" />`
@@ -135,5 +137,7 @@
 
 ### References:
 1.http://www.solrtutorial.com/schema-xml.html
+
 2. https://lucene.apache.org/solr/guide/8_5/solr-tutorial.html
+
 3.http://www.lucenetutorial.com/lucene-vs-solr.html
