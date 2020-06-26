@@ -5,6 +5,7 @@
 **1. Initially, generated an instance directory in solr named music2 and edited the schema.xml file**
 
 `solrctl instancedir --generate /tmp/music2`
+
 `gedit /tmp/music2/conf/schema.xml`
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c1.PNG)
@@ -34,6 +35,7 @@
 **3.After editing and saving that Schema.XML file now creating a directory names music2 and loading this lucene schema file to the Solr and creating a collection music2**
 
 `solrctl instancedir --create music2 /tmp/music2`
+
  `solrctl collection --create music2`
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c1.2.PNG)
@@ -86,8 +88,11 @@
 **1.Initially, I generated an instance directory in solr named booksnew and edited the schema.xml file. After modifying and saving that schema.XML file, then creating a directory named booksnew and loading this Lucene schema file to the Solr and creating a collection booksnew**
 
 `solrctl instancedir --generate /tmp/booknew`
- `gedit /tmp/booknew/conf/schema.xml`
+
+`gedit /tmp/booknew/conf/schema.xml`
+
  `solrctl instancedir --create booknew /tmp/booknew`
+
 `solrctl collection --create booknew`
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c2.PNG)
@@ -95,7 +100,9 @@
 **2. These are the fields that are added to the schema.xml file**
 
 `<field name="series_t" type="text_general" indexed="true" stored="true"/>`
+
 `<field name="sequence_i" type="text_general" indexed="true" stored="true"/>`
+
 `<field name="genre_s" type="text_general" indexed="true" stored="true"/>`
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-6/Documentation/c2.PNG)
