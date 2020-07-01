@@ -131,27 +131,30 @@ To find the name and length of the employees whose name starts with 's'
 **2. creating a new table course in Cassandra server and loading the courses_entries file from the local system to the Cassandra.**
  
 `create table course (name text, location text, instructor text PRIMARY KEY);`
+ 
+`copy course (name, location, instructor) from 'C:\Users\manas\Downloads\courses_entries.csv' WITH DELIMITER=',' AND HEADER = TRUE;`
+
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i16.PNG)
 
- `copy course (name, location, instructor) from 'C:\Users\manas\Downloads\courses_entries.csv' WITH DELIMITER=',' AND HEADER = TRUE;`
-
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i17.PNG)
 
 **To select all records from course table.**
 
-**To select instructors and course where course is "Biology"**
+**To select instructors and course where the course is "Biology"**
 
 `select * from course;`
 
 `select name,instructor from course where name ='Biology' allow filtering;`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i19.PNG)
+
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i17.PNG)
 
 
 ### References
 1.https://umkc.app.box.com/s/6xc5q85r7aht8fx8wadb03se4l8d79o4
+
 2.https://issues.apache.org/jira/browse/CASSANDRA-8222
+
 3.https://umkc.app.box.com/s/xw305tyjz44wdo237l1gzr2fzvso2wwm
 
 
