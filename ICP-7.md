@@ -83,13 +83,13 @@
 `LANGUAGE javascript AS `
 `$$ column.charAt(0).toUpperCase() + column.slice(1) $$;`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i9.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i8.1.PNG)
 
 **captilizing the first letter of all the names from employee.**
 
 `select displayname(lastname) from employee;`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i11.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i9.PNG)
 
 **created a user-defined function len to find the length of the last name.**
 
@@ -100,25 +100,25 @@
    `LANGUAGE java AS '`
    `return input.length();';`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i12.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i11.PNG)
 
 **created a custom index on the last name for the last name field of the employee table.**
 
  `CREATE CUSTOM INDEX firstname_idx ON employee (lastname) USING 'org.apache.cassandra.index.sasi.SASIIndex' WITH OPTIONS = {'mode': 'PREFIX', 'analyzer_class': 'org.apache.cassandra.index.sasi.analyzer.StandardAnalyzer', 'case_sensitive': 'false'};`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i13.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i10.PNG)
 
 **To find the name and length of the employees whose name starts with 'G'**
 
  `select lastname, len(lastname) as length from employee where lastname like 'G%';`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i14.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i13.PNG)
 
 **To find the name and length of the employees whose name starts with 'j'**
 
  `select displayname(lastname), len(lastname) as length from employee where lastname like 'j%';`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i15.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i14.PNG)
 
 
 
@@ -126,17 +126,17 @@ To find the name and length of the employees whose name starts with 's'
 
 `select displayname(lastname), len(lastname) as length from employee where lastname like 's%';`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i16.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i15.PNG)
 
 **2. creating a new table course in Cassandra server and loading the courses_entries file from the local system to the Cassandra.**
  
 `create table course (name text, location text, instructor text PRIMARY KEY);`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i17.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i16.PNG)
 
  `copy course (name, location, instructor) from 'C:\Users\manas\Downloads\courses_entries.csv' WITH DELIMITER=',' AND HEADER = TRUE;`
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i18.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-7/Documentation/i17.PNG)
 
 **To select all records from course table.**
 
