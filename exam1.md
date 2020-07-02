@@ -1,4 +1,4 @@
-# Exam-1 submission
+# Project-based Exam-1
 ## Task1:
 ### Introduction:  Facebook is one of the most popular used social media applications in today's world and generated terabytes of data every day. The task is to find mutual friends for all the input pairs the same as Facebook using a Big data technology Hadoop Map and reduce algorithm.
 Objective: To create a Hadoop map-reduce algorithm to find mutual friends for the given input pairs.
@@ -92,7 +92,9 @@ ii. Now performing the Fb Mutual friends Hadoop Map reduces algorithm on the inp
 5. Everyone in the team has divided the tasks equally and individually working on them but in case of facing challenges, we as a team are to figure that out.
 ### GitHub links:
 [Task 2.1](https://github.com/MohitSriram/BDP/wiki/Lab-1)
-[Task 2.2](https://github.com/alekhyathangallapelly97/BDP/wiki/project1)]
+
+[Task 2.2](https://github.com/alekhyathangallapelly97/BDP/wiki/project1)
+
 [Task 3](https://github.com/SrujanReddyTirupally/BigDataProgramming-ProjectBasedExam1/wiki)
 ### Video Link
 [Video Link](https://drive.google.com/drive/folders/14GG6sHLuksJPBUOFADjhX_UYcKxPeKRG?usp=sharing)
