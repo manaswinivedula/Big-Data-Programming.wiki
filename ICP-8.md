@@ -16,19 +16,19 @@
 
 2.
 
-i. Initially, the input file is read from the given path with the help of SparkContext.
+*  Initially, the input file is read from the given path with the help of SparkContext.
 
-ii.each lines are split when there is a space between the words with the help of flat map spark transformation.
+* each lines are split when there is a space between the words with the help of flat map spark transformation.
 
-iii. After splitting each word then they are reduced with the “Reduce by key” spark transformation.
+* After splitting each word then they are reduced with the “Reduce by key” spark transformation.
 
-iv. Finally, the reduced output is sorted according to the keys in alphabetical order.
+* Finally, the reduced output is sorted according to the keys in alphabetical order.
 
-v. Then it is saved as output file with the “saveAsTextFile” spark action.
+* Then it is saved as output file with the “saveAsTextFile” spark action.
 
-vi. Then in order to count the unique words in the file performed “count” spark action.
+* Then in order to count the unique words in the file performed “count” spark action.
 
-vii. with the help of “for each” spark action, the output of unique word count is printed on the console.
+* with the help of “for each” spark action, the output of unique word count is printed on the console.
 
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-8/Documentation/c2.PNG)
@@ -61,9 +61,9 @@ vii. with the help of “for each” spark action, the output of unique word cou
 
 * Finally, the reduced output is grouped according to the dates and sorted according to the values in the list.
 
-vi. with the help of “for each” spark action the final output is printed on the console.
+* with the help of “for each” spark action the final output is printed on the console.
 
-vii. Then it is saved as output file with the “saveAsTextFile” spark action.
+* Then it is saved as output file with the “saveAsTextFile” spark action.
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-8/Documentation/c7.PNG)
 
