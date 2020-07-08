@@ -67,15 +67,15 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-8/Documentation/c7.PNG)
 
-3. The input text file is shown below.
+2. The input text file is shown below.
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-8/Documentation/c8.PNG)
 
-4. The output text file is shown below.
+3. The output text file is shown below.
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-8/Documentation/c9.PNG)
 
-5. The output printed on the console with the help of "for each" spark action. 
+4. The output printed on the console with the help of "for each" spark action. 
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-8/Documentation/c10.PNG)
 
