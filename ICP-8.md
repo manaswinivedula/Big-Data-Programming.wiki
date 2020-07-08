@@ -59,7 +59,7 @@
 
 * After splitting each word then they are reduced by the hash partitioner into key-value pairs.
 
-* Finally, the reduced output is grouped according to the dates and sorted according to the values in the list.
+* Finally, the reduced output is grouped according to the dates and sorted according to the values in the list in the reducer phase.
 
 * with the help of “for each” spark action the final output is printed on the console.
 
