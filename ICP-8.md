@@ -51,12 +51,18 @@ vii. with the help of “for each” spark action, the output of unique word cou
 
 ### Task 2 Secondary Sorting
 1.
-i. A user-defined function named “parsing_line” is defined for parsing the input data according to the required format.
-ii. Then the input file is read from the given path with the help of SparkContext.
-iii.each lines are split when there is a comma separator between the words with the help of map spark transformation and then they are stored in the required format.
-iv. After splitting each word then they are reduced by the hash partitioner into key-value pairs.
-v.Finally, the reduced output is grouped according to the dates and sorted according to the values in the list.
+*  A user-defined function named “parsing_line” is defined for parsing the input data according to the required format.
+
+* Then the input file is read from the given path with the help of SparkContext.
+
+* each line is split when there is a comma separator between the words with the help of map spark transformation and then they are stored in the required format.
+
+* After splitting each word then they are reduced by the hash partitioner into key-value pairs.
+
+* Finally, the reduced output is grouped according to the dates and sorted according to the values in the list.
+
 vi. with the help of “for each” spark action the final output is printed on the console.
+
 vii. Then it is saved as output file with the “saveAsTextFile” spark action.
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-8/Documentation/c7.PNG)
