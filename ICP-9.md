@@ -57,7 +57,7 @@ The graph that is taken as input for this task is as shown below.
 * If not then the element is added to the visited list.
  
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-9/Documentation/c6.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-9/Documentation/c8.PNG)
 
 The output of all the depth-first search with all the nodes is displayed below.
 
