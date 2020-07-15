@@ -96,24 +96,19 @@ The following is the output
 
 
 
-1.2 performing the count on the column countries
+1.2 performing the count on the column countries and performing the average age for each country
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-10/Documentation/q8.PNG)
 
-The following is the output
+The following is the output for performing count on countries
 
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-10/Documentation/o8.PNG)
 
 
 
-1.3 performing the average age for each country
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-10/Documentation/q9.PNG)
-
-
-
-The following is the output
+The following is the output for the average age for each country
 
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-10/Documentation/o9.PNG)
