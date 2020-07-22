@@ -1,6 +1,6 @@
-##Spark Graph Frames and Graph X
+## Spark Graph Frames and Graph X
 
-###Initial installations of libraries
+### Initial installations of libraries
 
 * Initially downloaded the graph frame package using the spark-shell as shown below
 
@@ -53,7 +53,7 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-12/Documentation/o.3.4.5.PNG)
 
-**6. Creating vertices, edges and finally using graph framework creating a graph g using the vertices, edges  **
+**6. Creating vertices, edges and finally using graph framework creating a graph g using the vertices, edges.**
 
 * The following is the source code
 
@@ -102,7 +102,7 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-12/Documentation/o10.PNG)
 
-**11.Applying motif findings on graph g. That means finding the repetitive subgraph from the main graph. **
+**11.Applying motif findings on graph g. That means finding the repetitive subgraph from the main graph.**
 
 * The following is the source code
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-12/Documentation/q11.PNG)
