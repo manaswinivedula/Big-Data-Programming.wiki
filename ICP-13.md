@@ -17,7 +17,7 @@
 
 ![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-13/Documentation/o1.PNG)
 
-**Creating Vertices and edges from the data frames and creating a graph from those vertices and edges. **
+**Creating Vertices and edges from the data frames and creating a graph from those vertices and edges.**
 
 * The following is the source code for creating and displaying the vertices, edges, and graph
 
@@ -92,7 +92,7 @@
 
 * The following is the output.
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-13/Documentation/o7.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-13/Documentation/o6.PNG)
 
 **2. BFS algorithm**
 
@@ -106,7 +106,7 @@
 * The following is the output
 
 
-![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-13/Documentation/o8.PNG)
+![](https://github.com/manaswinivedula/Big-Data-Programming/blob/master/ICP-13/Documentation/o7.PNG)
 
 ### References
 1.https://spark.apache.org/docs/latest/graphx-programming-guide.html
