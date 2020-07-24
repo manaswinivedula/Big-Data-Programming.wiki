@@ -83,7 +83,7 @@
 ### Bonus
 **2. Label Propagation Algorithm**
 
-* It is a semi-supervised Machine learning algorithm that is used to label the dataset in which semi data has been labeled and divides them into groups.
+* It is a semi-supervised Machine learning algorithm that is used to label the unlabeled dataset. Initially, some part of data is being labeled and the remaining data find labels from the labeled data labeled by dividing them into groups.
 
 * The following is the source code
 
