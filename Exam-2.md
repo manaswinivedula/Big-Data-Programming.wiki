@@ -107,13 +107,13 @@ I have created a Mapper and reducer functionality to find the mutual friends in 
 
 **2. Explain the usage of the above all questions in today’s World.**
 
-**Task1-** It is used to find the mutual friends on social media platforms like Facebook, Twitter, Instagram in order to make the connectivity easy and help people to expand their network which is beneficial in many ways.
+**Task1-** It is used to find mutual friends on social media platforms like Facebook, Twitter, Instagram in order to make the connectivity easy and help people to expand their network which is beneficial in many ways.
 
-**Task2- **It is used to find the patterns in the underlying data or to bring out meaningful insights from the data, mainly this task plays a key role in Data analytics.
+**Task2-**It is used to find the patterns in the underlying data or to bring out meaningful insights from the data, mainly this task plays a key role in Data analytics.
 
-**Task 3- **Spark Streaming is one of the important features of the spark. As internet became part of our lives data generated per second is huge so to streaming that data is the main thing to perform or deduce something from the data.
+**Task 3-**Spark Streaming is one of the important features of the spark. As the internet became part of our lives data generated per second is huge so to streaming that data is the main thing to perform or deduce something from the data.
 
-**Task 4 –** Page ranking is very useful for to get the best quality of the website rather than getting some other unnecessary sites.
+**Task 4 –** Page ranking is very useful for getting the best quality of the website rather than getting some other unnecessary sites.
 
 **3. Mention the portion of the project clearly which you have worked.**
 
