@@ -9,14 +9,17 @@
 ## Contributions and Links
 
 Manaswini Vedula -Task1
+
 Srujan reddy -Task2[link for profile](https://github.com/SrujanReddyTirupally/BigDataProgramming-ProjectBasedExam2)
+
 Alekhya Thangallapelly- Task 3[link for profile](https://github.com/alekhyathangallapelly97/BDP/tree/master/PROJECT2)
+
 Mohit Sriram Tirumala - Task4 [link for profile](https://drive.google.com/drive/folders/1pccm9Dw0XcdwLSQIHZqSbCm7gVfFYVCN)
 
 
 ### Task1:
 
-** Introduction:** Facebook is one of the most popular social media platforms in today's world. It is generating petabytes of data every day and numerous new accounts will be created, and millions of new connections will be established each day.  So, to know whether the person who sent you a request on Face book we can come to know that with the help of finding the mutual connections on Facebook.
+**Introduction:** Facebook is one of the most popular social media platforms in today's world. It is generating petabytes of data every day and numerous new accounts will be created, and millions of new connections will be established each day.  So, to know whether the person who sent you a request on Face book we can come to know that with the help of finding the mutual connections on Facebook.
 Objective: To write a map-reduce algorithm to find mutual friends for the given input pairs using Apache Spark.
 
 ### Approach:
